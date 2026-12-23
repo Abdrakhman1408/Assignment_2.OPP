@@ -43,6 +43,6 @@ One bug I encountered was an incorrect array index
 when removing a song. I fixed it by shifting the
 remaining songs one position to the left.
 
-AI tool: ChatGPT.
+AI tool: Gemini.
 I used AI to understand the assignment requirements,
-learn Java concepts and help write and explain code.
+learn Java concepts and help explain code.
