@@ -14,7 +14,7 @@ The program demonstrates object-oriented programming concepts such as encapsulat
 
 ### UML Class Diagram
 
-![UML Class Diagram](docs/screenshots/UMLClassDiagram.png)
+![UML Class Diagram](docs/screenshots/Diagram.png)
 
 ## 2. How to Compile and Run
 
