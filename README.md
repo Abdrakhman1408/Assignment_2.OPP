@@ -14,7 +14,7 @@ The program demonstrates object-oriented programming concepts such as encapsulat
 
 ### UML Class Diagram
 
-![UML Class Diagram](docs/classes.png)
+![UML Class Diagram](docs/screenshots.png)
 
 ## 2. How to Compile and Run
 
@@ -49,7 +49,7 @@ The following screenshot shows the output of the Main program.
 
 The following screenshot shows that all tests passed successfully.
 
-![LabTests Results](docs/screenshots/tests-passed.png)
+![LabTests Results](docs/screenshots/tests-output.png)
 
 ## 4. Encapsulation and Object Relationships
 
@@ -69,4 +69,4 @@ It is aggregation because a Song can exist independently of a Playlist. A song c
 
 ## 5. AI Usage
 
-ChatGPT was used to help understand the assignment requirements, explain Java concepts.
+Gemini was used to help understand the assignment requirements, explain Java concepts.
