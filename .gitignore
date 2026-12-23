@@ -1,0 +1,16 @@
+# Compiled Java files
+*.class
+
+# Output directory
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
