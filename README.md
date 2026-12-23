@@ -1,6 +1,3 @@
-# Assignment_2.OPP
-
-
 # Assignment 2 - Playlist
 
 ## 1. What the program does
